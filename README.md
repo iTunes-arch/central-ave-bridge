@@ -1,29 +1,14 @@
 # Central Ave viaduct, Hanson Park, Chicago: browser simulation
 
-Live at the GitHub Pages site for this repository. `index.html` is one self-contained file and also works offline.
-URL options: `?q=ultra|high|balanced|battery` sets quality (phones default to balanced), `?t=19.9` sets the hour (local time, June 21), `?v=0..12` opens a camera view.
+Live at the GitHub Pages site for this repository. `index.html` is one self-contained file (about 11.8 MB) and also works offline.
 
-## Built from real data
-- Building footprints, stories, year built, addresses and names: City of Chicago building footprints (2015 release, MIT).
-- Streets, widths, classes and elevation levels: City of Chicago street centerlines (2015 release, MIT).
-- Metra MD-W track alignment and the Hanson Park stop: Metra GTFS.
-- Main bridge: FHWA National Bridge Inventory 016654700000000 (2004, steel continuous multi-beam, 3 spans, 46.6 m main span, 80.1 m long, 21.3 m deck, 4 lanes).
-- Homer St underpass: NBI 016654900000000 (2004, prestressed concrete, 21.3 m span, 23.7 m deck). The inventory calls the road under it "Access Dr".
-- Sun position for Chicago on June 21, including real sunrise and sunset times.
-
-## Estimated
-- The ramp height profile, girder spacing, pier and stair layout, railings, fence, lights and power poles are estimated from the inventory figures and station descriptions.
-- Central meets Grand Ave at a signalized street-level intersection. A 2023 city traffic study for 5501 W Grand describes it that way, but the 2015 street file marks Central as elevated there.
-- Facade materials, window layouts and roof types are picked from building type, size, age and street, not surveyed building by building.
-- Trees, parked cars and traffic are placed by rule. The wider city past about 900 m is generic.
-- The open land southwest of the bridge has no buildings in the 2015 footprint data. Anything built there since isn't shown.
-
-## No AI imagery
-All textures are drawn in code (canvas). No AI image or video generation was used anywhere in this build.
+This is the full version: the viaduct and the city around it, with driving, a suspension and tire model, soft-body crash damage with a Repair button, and walking.
 
 ## Credits
-- City of Chicago data portal: building footprints and street centerlines (MIT).
-- Metra GTFS.
+The page lists its sources in its own credits panel. In short:
 - Map data © OpenStreetMap contributors, ODbL.
-- FHWA National Bridge Inventory.
-- three.js (MIT), see THIRD-PARTY-LICENSES.txt.
+- City of Chicago building footprints and street centerlines (MIT).
+- 2017 USGS Cook County lidar, Cook County orthophotos and USGS NAIP imagery.
+- USDOT National Bridge Inventory.
+- Photos and Street View were used as visual reference only.
+- three.js r170 (MIT), see THIRD-PARTY-LICENSES.txt.
